@@ -1,30 +1,30 @@
 {
-  "generatedAt": "2026-12-04T00:36:53+00:00",
+  "generatedAt": "2026-12-05T00:34:18+00:00",
   "machines": [
     {
       "name": "atlas",
       "role": "primary hypervisor",
       "location": "Bangalore",
       "hardware": "a Lenovo ThinkCentre M715q Tiny",
-      "os": "Proxmox VE 9.2",
+      "os": "Proxmox VE 9.3",
       "kernel": "7.0",
       "cpu": "AMD Ryzen 5 2400GE",
       "threads": 8,
       "memoryGb": 16,
       "storageGb": 736,
-      "bootTime": 1788503426,
+      "bootTime": 1796410148,
       "guests": {
         "running": 11,
         "total": 12
       },
-      "load": 0.97
+      "load": 1.2
     },
     {
       "name": "vesta",
       "role": "secondary hypervisor",
       "location": "Navi Mumbai",
       "hardware": "a headless Ryzen desktop",
-      "os": "Proxmox VE 9.2",
+      "os": "Proxmox VE 9.3",
       "kernel": "7.0",
       "cpu": "AMD Ryzen 5 5500",
       "threads": 12,
@@ -35,7 +35,7 @@
         "running": 13,
         "total": 13
       },
-      "load": 0.86
+      "load": 0.38
     },
     {
       "name": "pippa",
@@ -48,9 +48,9 @@
       "threads": 4,
       "memoryGb": 1,
       "storageGb": 62,
-      "bootTime": 1789861085,
-      "load": 0.96,
-      "tempC": 54.8
+      "bootTime": 1796411035,
+      "load": 0.8,
+      "tempC": 52.1
     }
   ]
 }
