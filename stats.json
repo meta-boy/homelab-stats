@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T00:34:18+00:00",
+  "generatedAt": "2026-12-06T00:38:33+00:00",
   "machines": [
     {
       "name": "atlas",
@@ -17,7 +17,7 @@
         "running": 11,
         "total": 12
       },
-      "load": 1.2
+      "load": 0.78
     },
     {
       "name": "vesta",
@@ -35,7 +35,7 @@
         "running": 13,
         "total": 13
       },
-      "load": 0.38
+      "load": 0.71
     },
     {
       "name": "pippa",
@@ -49,7 +49,7 @@
       "memoryGb": 1,
       "storageGb": 62,
       "bootTime": 1796411035,
-      "load": 0.8,
+      "load": 0.42,
       "tempC": 52.1
     }
   ]
