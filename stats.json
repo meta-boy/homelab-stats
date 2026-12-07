@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T00:38:33+00:00",
+  "generatedAt": "2026-12-07T00:42:19+00:00",
   "machines": [
     {
       "name": "atlas",
@@ -12,12 +12,12 @@
       "threads": 8,
       "memoryGb": 16,
       "storageGb": 736,
-      "bootTime": 1796410148,
+      "bootTime": 1796410149,
       "guests": {
         "running": 11,
         "total": 12
       },
-      "load": 0.78
+      "load": 0.47
     },
     {
       "name": "vesta",
@@ -30,12 +30,12 @@
       "threads": 12,
       "memoryGb": 32,
       "storageGb": 1980,
-      "bootTime": 1793817136,
+      "bootTime": 1793817137,
       "guests": {
         "running": 13,
         "total": 13
       },
-      "load": 0.71
+      "load": 1.06
     },
     {
       "name": "pippa",
@@ -49,8 +49,8 @@
       "memoryGb": 1,
       "storageGb": 62,
       "bootTime": 1796411035,
-      "load": 0.42,
-      "tempC": 52.1
+      "load": 0.51,
+      "tempC": 51.5
     }
   ]
 }
