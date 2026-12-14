@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T00:35:19+00:00",
+  "generatedAt": "2026-12-14T00:31:37+00:00",
   "machines": [
     {
       "name": "atlas",
@@ -17,7 +17,7 @@
         "running": 11,
         "total": 12
       },
-      "load": 0.43
+      "load": 0.5
     },
     {
       "name": "vesta",
@@ -35,22 +35,7 @@
         "running": 12,
         "total": 13
       },
-      "load": 0.11
-    },
-    {
-      "name": "pippa",
-      "role": "camera and metrics",
-      "location": "Bangalore",
-      "hardware": "a Raspberry Pi 3 Model B",
-      "os": "Debian GNU/Linux 12 (bookworm)",
-      "kernel": "6.12",
-      "cpu": "Cortex-A53",
-      "threads": 4,
-      "memoryGb": 1,
-      "storageGb": 62,
-      "bootTime": 1797014553,
-      "load": 0.45,
-      "tempC": 51.0
+      "load": 0.89
     }
   ]
 }
